@@ -1,1 +1,2 @@
-- 挂载Perfmgr
+- 更新perfmgr
+- 预估不兼容OS3
